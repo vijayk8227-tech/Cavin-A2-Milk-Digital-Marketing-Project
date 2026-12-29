@@ -39,7 +39,7 @@ Cavin-A2-Milk-Digital-Marketing-Project/
 │   ├── website-architecture-and-audit.md
 │   └── screenshots/
 │       └── README.md
-├── 02-SEO-and-Analytics/
+├── 0SEO2--and-Analytics/
 │   ├── on-page-and-technical-seo-report.md
 │   ├── keyword-research-plan.csv
 │   └── screenshots/
