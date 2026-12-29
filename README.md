@@ -4,7 +4,7 @@ End-to-end digital marketing portfolio project built for **Cavin's A2 Milk** tar
 
 * **Author:** Vijayakumar Karthikeyan
 * **Program:** Digital Marketing — Login 360
-* **Live Website:** https://cavinmilk.lovestoblog.com/
+* **Live Website:** https://share.gemini.google/DqxQKSoLzUa2
 
 ---
 
