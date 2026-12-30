@@ -2,7 +2,7 @@
 
 **Project:** Cavin's A2 Milk Digital Marketing Project  
 **Target Location:** Chennai, Tamil Nadu (Key Clusters: Velachery, Adyar, Anna Nagar, OMR, T. Nagar, Thiruvanmiyur)  
-**Live Landing Page:** https://cavinmilk.lovestoblog.com/  
+**Live Landing Page:**https://share.gemini.google/DqxQKSoLzUa2  
 **Sample Monthly Planning Budget:** ₹15,000 (Illustrative Academic Plan)  
 **Author:** Vijayakumar Karthikeyan  
 
