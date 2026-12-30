@@ -2,7 +2,7 @@
 
 ## 1. Platform Configuration
 
-* **Live URL:** [https://cavinmilk.lovestoblog.com/](https://cavinmilk.lovestoblog.com/)
+* **Live URL:** https://share.gemini.google/DqxQKSoLzUa2
 * **CMS:** WordPress
 * **Page Builder:** Elementor
 * **Permalink Structure:** Post Name (`/%postname%/`)
