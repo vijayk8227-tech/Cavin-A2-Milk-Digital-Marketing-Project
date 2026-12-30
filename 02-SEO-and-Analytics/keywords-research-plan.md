@@ -26,7 +26,7 @@ This repository brings together the live WordPress website documentation, on-pag
 | **Project Documentation Date** | October 2026 (GitHub Package Updated December 2026) |
 | **Location Focus** | Chennai, Tamil Nadu, India |
 
-> **Hosting Note:** An earlier project build was documented on `nutriaura.kesug.com`, which was later deactivated due to free-hosting inactivity. The active production site showcased in this repository is **[https://cavinmilk.
+> **Hosting Note:** An earlier project build was documented on `nutriaura.kesug.com`, which was later deactivated due to free-hosting inactivity. The active production site showcased in this repository is
 https://share.gemini.google/DqxQKSoLzUa2
 ---
 
