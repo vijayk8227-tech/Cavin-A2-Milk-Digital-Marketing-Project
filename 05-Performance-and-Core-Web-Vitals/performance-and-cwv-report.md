@@ -1,7 +1,7 @@
 # Performance, Core Web Vitals & Pre-Submission QA Report
 
 **Project:** Cavin's A2 Milk Digital Marketing Project (Chennai)  
-**Live Website:** https://cavinmilk.lovestoblog.com/  
+**Live Website:**   https://share.gemini.google/DqxQKSoLzUa2
 **Author:** Vijayakumar Karthikeyan  
 **Stack:** WordPress, Elementor, LiteSpeed Cache, Rank Math SEO, WPForms, GA4, Google Search Console (InfinityFree hosting)
 
