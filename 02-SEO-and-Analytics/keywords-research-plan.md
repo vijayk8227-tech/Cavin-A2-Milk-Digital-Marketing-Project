@@ -20,14 +20,14 @@ This repository brings together the live WordPress website documentation, on-pag
 | **Institute** | LOGIN360 |
 | **Mentor / Trainer** | Ms. Divya |
 | **Target Brand / Product** | Cavin A2 Milk (Farm-Fresh A2 Cow Milk & Dairy) |
-| **Live Website** | [https://cavinmilk.lovestoblog.com/](https://cavinmilk.lovestoblog.com/) |
+| **Live Website** | [(https://share.gemini.google/DqxQKSoLzUa2)] |
 | **Portfolio** | [https://portfolio-wheat-alpha-83.vercel.app](https://portfolio-wheat-alpha-83.vercel.app) |
 | **Primary Conversion Channel** | WhatsApp Click-to-Chat Lead Funnel |
 | **Project Documentation Date** | October 2026 (GitHub Package Updated December 2026) |
 | **Location Focus** | Chennai, Tamil Nadu, India |
 
-> **Hosting Note:** An earlier project build was documented on `nutriaura.kesug.com`, which was later deactivated due to free-hosting inactivity. The active production site showcased in this repository is **[https://cavinmilk.lovestoblog.com/](https://cavinmilk.lovestoblog.com/)**.
-
+> **Hosting Note:** An earlier project build was documented on `nutriaura.kesug.com`, which was later deactivated due to free-hosting inactivity. The active production site showcased in this repository is **[https://cavinmilk.
+https://share.gemini.google/DqxQKSoLzUa2
 ---
 
 ## Repository Structure
