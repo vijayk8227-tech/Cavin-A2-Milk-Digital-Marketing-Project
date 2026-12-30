@@ -2,7 +2,7 @@
 
 **Project:** Cavin's A2 Milk Digital Marketing Project  
 **Target Market:** Chennai, Tamil Nadu  
-**Live Website:** https://cavinmilk.lovestoblog.com/  
+**Live Website:** https://share.gemini.google/DqxQKSoLzUa2
 **Author:** Vijayakumar Karthikeyan  
 
 ---
