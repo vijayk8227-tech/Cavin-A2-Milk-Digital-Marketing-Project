@@ -4,7 +4,7 @@
 **Program:** Digital Marketing Training — Login 360 (June Batch)  
 **Mentor:** Divi  
 **Target Market:** Chennai, Tamil Nadu  
-**Live Website:** https://cavinmilk.lovestoblog.com/  
+**Live Website:**  https://share.gemini.google/DqxQKSoLzUa2
 **Repository:** https://github.com/vijayk8227-tech/Cavin-A2-Milk-Digital-Marketing-Project  
 
 ---
